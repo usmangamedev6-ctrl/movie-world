@@ -1,0 +1,34 @@
+
+# NEXT BATTLE ROYALE
+
+An original Unreal Engine 5 Battle Royale project.
+
+## Platforms
+- Android
+- Windows PC
+
+## Game Modes
+- Offline AI
+- Online Multiplayer
+- Solo
+- Duo
+- Squad
+
+## Planned Systems
+- Third Person Character
+- Aircraft and Parachute
+- Large Island Map
+- AI Opponents
+- Vehicles
+- Inventory
+- Safe Zone
+- Matchmaking
+- Dedicated Servers
+
+## Engine
+Unreal Engine 5
+
+## Programming
+C++ and Blueprints
+
+Development status: Initial source preparation.
